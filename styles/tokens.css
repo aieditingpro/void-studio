@@ -1,0 +1,212 @@
+/* ============================================================
+   VOID STUDIO — DESIGN TOKENS
+   Three-layer architecture: Primitives → Semantic → Component
+   NEVER hardcode hex values in components — always use tokens
+   ============================================================ */
+
+:root {
+
+  /* === LAYER 1: PRIMITIVES ===
+     Raw values only. Named by value, not purpose.
+     Never reference these directly in components.
+  ================================================ */
+
+  /* Color primitives */
+  --primitive-black-950: #080808;
+  --primitive-black-900: #0d0d0d;
+  --primitive-black-800: #141414;
+  --primitive-black-700: #1c1c1c;
+  --primitive-black-600: #242424;
+  --primitive-black-500: #2e2e2e;
+
+  --primitive-white-100: #f5f2ee;
+  --primitive-white-200: #e8e4de;
+  --primitive-white-300: #c9c4bc;
+
+  --primitive-accent-400: #c8ff00;
+  --primitive-accent-300: #d6ff4d;
+  --primitive-accent-200: #e4ff99;
+
+  --primitive-gray-700: #888880;
+  --primitive-gray-600: #66665f;
+  --primitive-gray-500: #444440;
+
+  /* Spacing primitives */
+  --primitive-space-1:  4px;
+  --primitive-space-2:  8px;
+  --primitive-space-3:  12px;
+  --primitive-space-4:  16px;
+  --primitive-space-5:  20px;
+  --primitive-space-6:  24px;
+  --primitive-space-8:  32px;
+  --primitive-space-10: 40px;
+  --primitive-space-12: 48px;
+  --primitive-space-16: 64px;
+  --primitive-space-20: 80px;
+  --primitive-space-24: 96px;
+  --primitive-space-32: 128px;
+
+  /* Radius primitives */
+  --primitive-radius-sm:   4px;
+  --primitive-radius-md:   8px;
+  --primitive-radius-lg:   16px;
+  --primitive-radius-full: 9999px;
+
+
+  /* === LAYER 2: SEMANTIC ===
+     Maps primitives to purpose.
+     These are the tokens used throughout main.css and components.css.
+  ==================================================================== */
+
+  /* Backgrounds */
+  --color-bg-primary:   var(--primitive-black-950);
+  --color-bg-surface:   var(--primitive-black-900);
+  --color-bg-elevated:  var(--primitive-black-800);
+  --color-bg-subtle:    var(--primitive-black-700);
+  --color-bg-overlay:   rgba(8, 8, 8, 0.85);
+
+  /* Text */
+  --color-text-primary:   var(--primitive-white-100);
+  --color-text-secondary: var(--primitive-white-300);
+  --color-text-muted:     var(--primitive-gray-700);
+  --color-text-inverse:   var(--primitive-black-950);
+
+  /* Accent */
+  --color-accent:        var(--primitive-accent-400);
+  --color-accent-hover:  var(--primitive-accent-300);
+  --color-accent-subtle: rgba(200, 255, 0, 0.08);
+  --color-accent-dim:    rgba(200, 255, 0, 0.15);
+
+  /* Borders */
+  --color-border:        rgba(245, 242, 238, 0.08);
+  --color-border-strong: rgba(245, 242, 238, 0.16);
+  --color-border-subtle: rgba(245, 242, 238, 0.04);
+
+  /* Spacing (semantic aliases) */
+  --space-1:  var(--primitive-space-1);
+  --space-2:  var(--primitive-space-2);
+  --space-3:  var(--primitive-space-3);
+  --space-4:  var(--primitive-space-4);
+  --space-5:  var(--primitive-space-5);
+  --space-6:  var(--primitive-space-6);
+  --space-8:  var(--primitive-space-8);
+  --space-10: var(--primitive-space-10);
+  --space-12: var(--primitive-space-12);
+  --space-16: var(--primitive-space-16);
+  --space-20: var(--primitive-space-20);
+  --space-24: var(--primitive-space-24);
+  --space-32: var(--primitive-space-32);
+
+  /* Radii */
+  --radius-sm:   var(--primitive-radius-sm);
+  --radius-md:   var(--primitive-radius-md);
+  --radius-lg:   var(--primitive-radius-lg);
+  --radius-full: var(--primitive-radius-full);
+
+  /* Typography */
+  --font-display: 'Bebas Neue', sans-serif;
+  --font-body:    'DM Sans', sans-serif;
+  --font-mono:    'DM Mono', monospace;
+
+  --text-hero:    clamp(72px, 13vw, 192px);
+  --text-display: clamp(48px, 7vw, 96px);
+  --text-heading: clamp(32px, 4vw, 56px);
+  --text-subhead: clamp(20px, 2.5vw, 28px);
+  --text-body-lg: 18px;
+  --text-body:    16px;
+  --text-sm:      14px;
+  --text-xs:      12px;
+
+  --leading-tight:  0.92;
+  --leading-snug:   1.1;
+  --leading-normal: 1.6;
+
+  --tracking-hero:  -0.02em;
+  --tracking-tight: -0.01em;
+  --tracking-wide:  0.12em;
+  --tracking-wider: 0.22em;
+
+  /* Layout */
+  --nav-height:       72px;
+  --container-max:    1280px;
+  --section-padding:  var(--space-24);
+
+
+  /* === LAYER 3: COMPONENT ===
+     Scoped to specific components.
+     Override semantic tokens for component-specific behaviour.
+  ============================================================= */
+
+  /* Buttons */
+  --btn-font:           var(--font-body);
+  --btn-font-size:      var(--text-sm);
+  --btn-font-weight:    500;
+  --btn-letter-spacing: var(--tracking-wide);
+  --btn-radius:         var(--radius-sm);
+  --btn-padding-x:      var(--space-6);
+  --btn-padding-y:      var(--space-3);
+  --btn-min-height:     44px;
+
+  --btn-accent-bg:      var(--color-accent);
+  --btn-accent-text:    var(--color-text-inverse);
+  --btn-accent-bg-hover: var(--color-accent-hover);
+
+  --btn-ghost-bg:       transparent;
+  --btn-ghost-text:     var(--color-text-primary);
+  --btn-ghost-border:   var(--color-border-strong);
+  --btn-ghost-bg-hover: var(--color-bg-elevated);
+
+  /* Nav */
+  --nav-bg-scrolled:    var(--color-bg-overlay);
+  --nav-border-scrolled: var(--color-border);
+  --nav-link-color:     var(--color-text-secondary);
+  --nav-link-hover:     var(--color-text-primary);
+
+  /* Cards */
+  --card-bg:            var(--color-bg-surface);
+  --card-border:        var(--color-border);
+  --card-border-hover:  var(--color-border-strong);
+  --card-radius:        var(--radius-md);
+  --card-padding:       var(--space-8);
+
+  /* Form inputs */
+  --input-bg:           var(--color-bg-elevated);
+  --input-border:       var(--color-border);
+  --input-border-focus: var(--color-accent);
+  --input-border-error: #ff4d4d;
+  --input-text:         var(--color-text-primary);
+  --input-placeholder:  var(--color-text-muted);
+  --input-radius:       var(--radius-sm);
+  --input-padding-x:    var(--space-4);
+  --input-padding-y:    var(--space-3);
+  --input-min-height:   44px;
+
+  /* Section labels */
+  --label-font:         var(--font-mono);
+  --label-size:         var(--text-xs);
+  --label-color:        var(--color-text-muted);
+  --label-tracking:     var(--tracking-wider);
+
+
+  /* === ANIMATION TOKENS === */
+
+  --duration-instant: 100ms;
+  --duration-fast:    150ms;
+  --duration-base:    300ms;
+  --duration-slow:    600ms;
+  --duration-hero:    700ms;
+  --duration-crawl:   1000ms;
+
+  --ease-linear:    linear;
+  --ease-out:       ease-out;
+  --ease-out-expo:  cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out:    cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-spring:    cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  /* Z-Index scale */
+  --z-base:    0;
+  --z-above:   10;
+  --z-nav:     100;
+  --z-overlay: 200;
+  --z-modal:   300;
+}

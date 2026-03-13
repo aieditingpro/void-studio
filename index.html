@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Void Studio — Design That Disappears Into Work</title>
+  <meta name="description" content="Void Studio gestaltet Logos, Websites und Markenidentitäten für Unternehmen, die nicht übersehen werden wollen.">
+
+  <!-- Preconnect for performance -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="styles/tokens.css">
+  <link rel="stylesheet" href="styles/main.css">
+  <link rel="stylesheet" href="styles/components.css">
+</head>
+<body>
+
+  <!-- Skip to content (accessibility) -->
+  <a href="#main-content" class="skip-link">Skip to content</a>
+
+  <!-- ============================================================
+       NAV
+  ============================================================ -->
+  <header role="banner">
+    <nav
+      id="main-nav"
+      class="nav"
+      role="navigation"
+      aria-label="Main navigation"
+    >
+      <div class="nav__inner container">
+
+        <!-- Logo -->
+        <a href="#" class="nav__logo" aria-label="Void Studio — zur Startseite">
+          <svg width="120" height="24" viewBox="0 0 120 24" fill="none" aria-hidden="true" focusable="false">
+            <text x="0" y="22" font-family="'Bebas Neue', sans-serif" font-size="24" fill="currentColor" letter-spacing="0.05em">VOID STUDIO</text>
+          </svg>
+        </a>
+
+        <!-- Desktop links -->
+        <ul class="nav__links" role="list">
+          <li><a href="#work" class="nav__link">Work</a></li>
+          <li><a href="#services" class="nav__link">Services</a></li>
+          <li><a href="#about" class="nav__link">About</a></li>
+          <li><a href="#contact" class="nav__link">Contact</a></li>
+        </ul>
+
+        <!-- CTA -->
+        <a href="#contact" class="btn btn--accent nav__cta">Start a Project</a>
+
+        <!-- Mobile hamburger -->
+        <button
+          class="nav__hamburger"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+          aria-label="Menü öffnen"
+        >
+          <span class="nav__hamburger-bar"></span>
+          <span class="nav__hamburger-bar"></span>
+        </button>
+
+      </div>
+    </nav>
+
+    <!-- Mobile menu -->
+    <div id="mobile-menu" class="mobile-menu" aria-hidden="true" role="dialog" aria-label="Navigation">
+      <ul class="mobile-menu__links" role="list">
+        <li><a href="#work"     class="mobile-menu__link">Work</a></li>
+        <li><a href="#services" class="mobile-menu__link">Services</a></li>
+        <li><a href="#about"    class="mobile-menu__link">About</a></li>
+        <li><a href="#contact"  class="mobile-menu__link">Contact</a></li>
+      </ul>
+      <a href="#contact" class="btn btn--accent mobile-menu__cta">Start a Project</a>
+    </div>
+  </header>
+
+  <!-- Sentinel for nav scroll state -->
+  <div id="nav-sentinel" aria-hidden="true" style="position:absolute;top:90vh;height:1px;width:1px;pointer-events:none;"></div>
+
+  <!-- ============================================================
+       MAIN CONTENT
+  ============================================================ -->
+  <main id="main-content">
+
+    <!-- =====================
+         HERO
+    ======================== -->
+    <section id="hero" class="hero" aria-labelledby="hero-heading">
+
+      <!-- WebGL canvas background -->
+      <canvas id="hero-canvas" class="hero__canvas" aria-hidden="true"></canvas>
+
+      <div class="hero__content container">
+
+        <div class="hero__box-outer">
+          <div class="hero__box-inner">
+
+            <h1 id="hero-heading" class="hero__headline">
+              <span class="visually-hidden">The Void</span>
+              <span class="js-char-split" aria-hidden="true">The Void</span>
+            </h1>
+
+            <p class="hero__sub">
+              Logos. Websites. Brands.<br>
+              Built with intention, stripped of noise.
+            </p>
+
+            <div class="hero__available">
+              <span class="hero__ping-wrapper" aria-hidden="true">
+                <span class="hero__ping-ring"></span>
+                <span class="hero__ping-dot"></span>
+              </span>
+              <p class="hero__available-text">Available for New Projects</p>
+            </div>
+
+            <div class="hero__cta-row">
+              <a href="#contact" class="btn btn--liquid">
+                <span class="btn-liquid__shadow" aria-hidden="true"></span>
+                <span class="btn-liquid__glass" aria-hidden="true"></span>
+                <span class="btn-liquid__label">Let's Go</span>
+              </a>
+              <a href="#work" class="btn btn--ghost">See Our Work</a>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =====================
+         SERVICES
+    ======================== -->
+    <section id="services" class="services section" aria-labelledby="services-heading">
+      <div class="container">
+
+        <span class="section-label" data-reveal="fade-in">02 / Services</span>
+        <h2 id="services-heading" class="services__heading" data-reveal>
+          What We Do
+        </h2>
+
+        <ul class="services-grid" role="list" data-reveal-stagger>
+
+          <!-- Logo Design -->
+          <li class="service-card">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="16" cy="16" r="10"/>
+                <path d="M12 16h8M16 12v8"/>
+                <path d="M16 6V2M16 30v-4M6 16H2M30 16h-4"/>
+              </svg>
+            </div>
+            <h3 class="service-card__title">Logo Design</h3>
+            <p class="service-card__desc">
+              Marks that mean something. We distil brand essence into a single, enduring symbol — built to scale from favicon to billboard.
+            </p>
+            <a href="#contact" class="service-card__cta" aria-label="Logo Design anfragen">
+              Start a project
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+                <path d="M3 8h10M9 4l4 4-4 4"/>
+              </svg>
+            </a>
+          </li>
+
+          <!-- Website Design -->
+          <li class="service-card">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="5" width="28" height="22" rx="2"/>
+                <path d="M2 11h28"/>
+                <circle cx="7" cy="8" r="1" fill="currentColor" stroke="none"/>
+                <circle cx="11" cy="8" r="1" fill="currentColor" stroke="none"/>
+                <circle cx="15" cy="8" r="1" fill="currentColor" stroke="none"/>
+              </svg>
+            </div>
+            <h3 class="service-card__title">Website Design</h3>
+            <p class="service-card__desc">
+              Websites that convert without compromising craft. From minimal portfolio sites to complex product platforms — designed and built with precision.
+            </p>
+            <a href="#contact" class="service-card__cta" aria-label="Website Design anfragen">
+              Start a project
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+                <path d="M3 8h10M9 4l4 4-4 4"/>
+              </svg>
+            </a>
+          </li>
+
+          <!-- Brand Identity -->
+          <li class="service-card">
+            <div class="service-card__icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 28L16 4l12 24"/>
+                <path d="M8 20h16"/>
+              </svg>
+            </div>
+            <h3 class="service-card__title">Brand Identity</h3>
+            <p class="service-card__desc">
+              Full visual systems — colour, type, motion, voice. We build brand identities that hold together across every touchpoint, forever.
+            </p>
+            <a href="#contact" class="service-card__cta" aria-label="Brand Identity anfragen">
+              Start a project
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+                <path d="M3 8h10M9 4l4 4-4 4"/>
+              </svg>
+            </a>
+          </li>
+
+        </ul>
+      </div>
+    </section>
+
+    <!-- =====================
+         WORK
+    ======================== -->
+    <section id="work" class="work section" aria-labelledby="work-heading">
+      <div class="container">
+
+        <div class="work__header">
+          <span class="section-label" data-reveal="fade-in">03 / Selected Work</span>
+          <h2 id="work-heading" class="work__heading" data-reveal>
+            Projects That<br>Define Brands
+          </h2>
+        </div>
+
+        <!-- Primary grid (asymmetric) -->
+        <div class="work-grid work-grid--primary" data-reveal-stagger>
+
+          <article class="work-item work-item--large">
+            <div class="work-item__image work-item__image--1" role="img" aria-label="Luma Health — Brand Identity Projekt">
+              <div class="work-item__overlay" aria-hidden="true"></div>
+            </div>
+            <div class="work-item__meta">
+              <span class="work-item__category">Brand Identity</span>
+              <h3 class="work-item__title">Luma Health</h3>
+              <span class="work-item__year">2024</span>
+            </div>
+          </article>
+
+          <div class="work-grid__side">
+            <article class="work-item">
+              <div class="work-item__image work-item__image--2" role="img" aria-label="Crest Architecture — Logo Design Projekt">
+                <div class="work-item__overlay" aria-hidden="true"></div>
+              </div>
+              <div class="work-item__meta">
+                <span class="work-item__category">Logo Design</span>
+                <h3 class="work-item__title">Crest Architecture</h3>
+                <span class="work-item__year">2024</span>
+              </div>
+            </article>
+
+            <article class="work-item">
+              <div class="work-item__image work-item__image--3" role="img" aria-label="Depth Coffee — Website Design Projekt">
+                <div class="work-item__overlay" aria-hidden="true"></div>
+              </div>
+              <div class="work-item__meta">
+                <span class="work-item__category">Website Design</span>
+                <h3 class="work-item__title">Depth Coffee</h3>
+                <span class="work-item__year">2024</span>
+              </div>
+            </article>
+          </div>
+
+        </div>
+
+        <!-- Secondary grid (3 equal) -->
+        <div class="work-grid work-grid--secondary" data-reveal-stagger>
+
+          <article class="work-item">
+            <div class="work-item__image work-item__image--4" role="img" aria-label="Axis Finance — Brand Identity Projekt">
+              <div class="work-item__overlay" aria-hidden="true"></div>
+            </div>
+            <div class="work-item__meta">
+              <span class="work-item__category">Brand Identity</span>
+              <h3 class="work-item__title">Axis Finance</h3>
+              <span class="work-item__year">2023</span>
+            </div>
+          </article>
+
+          <article class="work-item">
+            <div class="work-item__image work-item__image--5" role="img" aria-label="Noon Studio — Logo Design Projekt">
+              <div class="work-item__overlay" aria-hidden="true"></div>
+            </div>
+            <div class="work-item__meta">
+              <span class="work-item__category">Logo Design</span>
+              <h3 class="work-item__title">Noon Studio</h3>
+              <span class="work-item__year">2023</span>
+            </div>
+          </article>
+
+          <article class="work-item">
+            <div class="work-item__image work-item__image--6" role="img" aria-label="Form & Field — Website Design Projekt">
+              <div class="work-item__overlay" aria-hidden="true"></div>
+            </div>
+            <div class="work-item__meta">
+              <span class="work-item__category">Website Design</span>
+              <h3 class="work-item__title">Form &amp; Field</h3>
+              <span class="work-item__year">2023</span>
+            </div>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =====================
+         ABOUT
+    ======================== -->
+    <section id="about" class="about section" aria-labelledby="about-heading">
+      <div class="container about__container">
+
+        <!-- Left: sticky header -->
+        <div class="about__header">
+          <span class="section-label" data-reveal="fade-in">04 / About</span>
+          <h2 id="about-heading" class="about__heading" data-reveal>
+            The<br>Studio
+          </h2>
+        </div>
+
+        <!-- Right: content -->
+        <div class="about__body">
+
+          <p class="about__manifesto" data-reveal>
+            We believe the best design is the kind you don't notice — until you can't imagine the brand without it. Void Studio exists in the space between restraint and impact: where less isn't lazy, it's precise.
+          </p>
+
+          <dl class="about__stats" data-reveal-stagger>
+            <div class="about__stat">
+              <dt class="about__stat-label">Founded</dt>
+              <dd class="about__stat-value">2024</dd>
+            </div>
+            <div class="about__stat">
+              <dt class="about__stat-label">Projects</dt>
+              <dd class="about__stat-value">40+</dd>
+            </div>
+            <div class="about__stat">
+              <dt class="about__stat-label">Approach</dt>
+              <dd class="about__stat-value">Radical Clarity</dd>
+            </div>
+            <div class="about__stat">
+              <dt class="about__stat-label">Studio</dt>
+              <dd class="about__stat-value">Berlin, DE</dd>
+            </div>
+          </dl>
+
+          <p class="about__closing" data-reveal>
+            We're a small team that works closely with founders, product teams, and marketing leads to create design systems that last. No bloat. No trend-chasing. Just the work that matters.
+          </p>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================
+         CONTACT
+    ======================== -->
+    <section id="contact" class="contact section" aria-labelledby="contact-heading">
+      <div class="container contact__container">
+
+        <!-- Left: info -->
+        <div class="contact__info">
+          <span class="section-label" data-reveal="fade-in">05 / Contact</span>
+          <h2 id="contact-heading" class="contact__heading" data-reveal>
+            Start<br>Something
+          </h2>
+
+          <div class="contact__details" data-reveal>
+            <a
+              href="mailto:hello@voidstudio.design"
+              class="contact__email"
+              aria-label="E-Mail an Void Studio senden"
+            >
+              hello@voidstudio.design
+            </a>
+            <p class="contact__location">Berlin, Germany</p>
+          </div>
+
+          <div class="contact__socials" data-reveal>
+            <!-- LinkedIn -->
+            <a
+              href="#"
+              class="contact__social-link"
+              aria-label="Void Studio auf LinkedIn"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/>
+                <circle cx="4" cy="4" r="2"/>
+              </svg>
+            </a>
+            <!-- Instagram -->
+            <a
+              href="#"
+              class="contact__social-link"
+              aria-label="Void Studio auf Instagram"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+              </svg>
+            </a>
+            <!-- Behance -->
+            <a
+              href="#"
+              class="contact__social-link"
+              aria-label="Void Studio auf Behance"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M22 7h-7V5h7v2zm1.726 10c-.442 1.297-2.029 3-5.101 3-3.074 0-5.564-1.729-5.564-5.675 0-3.91 2.325-5.92 5.466-5.92 3.082 0 4.964 1.782 5.375 4.426.078.506.109 1.188.095 2.14H15.97c.13 3.211 3.483 3.312 4.588 2.029H23.7zM15.999 14c.073-.637.213-1.972 1.861-1.972 1.635 0 1.826 1.335 1.917 1.972H15.999zm-4.255 3.84c1.189-.334 1.938-1.318 1.938-2.584 0-2.256-1.793-3.356-4.03-3.356H2v9.6h7.752c2.305 0 4.234-1.005 4.234-3.66-.001-.906-.383-1.72-1.015-2.185l-.226.185zM4 9h4.5c.978 0 1.847.372 1.847 1.488 0 1.012-.759 1.571-1.77 1.571H4V9zm5.047 5.875c1.092 0 1.953.54 1.953 1.647S10.14 18 9.047 18H4v-3.125h5.047z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right: form -->
+        <div class="contact__form-wrapper" data-reveal>
+          <form
+            class="contact-form"
+            novalidate
+            aria-label="Projektanfrage"
+          >
+
+            <div class="form-row form-row--2">
+              <div class="form-group">
+                <label for="name" class="form-label">Name</label>
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  class="form-input"
+                  placeholder="Max Mustermann"
+                  required
+                  aria-required="true"
+                  autocomplete="name"
+                >
+              </div>
+              <div class="form-group">
+                <label for="email" class="form-label">E-Mail</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  class="form-input"
+                  placeholder="max@firma.de"
+                  required
+                  aria-required="true"
+                  autocomplete="email"
+                >
+              </div>
+            </div>
+
+            <div class="form-row form-row--2">
+              <div class="form-group">
+                <label for="company" class="form-label">Unternehmen</label>
+                <input
+                  type="text"
+                  id="company"
+                  name="company"
+                  class="form-input"
+                  placeholder="Firma GmbH"
+                  autocomplete="organization"
+                >
+              </div>
+              <div class="form-group">
+                <label for="service" class="form-label">Service</label>
+                <select
+                  id="service"
+                  name="service"
+                  class="form-input form-select"
+                  aria-label="Gewünschten Service auswählen"
+                >
+                  <option value="" disabled selected>Auswählen…</option>
+                  <option value="logo">Logo Design</option>
+                  <option value="website">Website Design</option>
+                  <option value="brand">Brand Identity</option>
+                  <option value="other">Sonstiges</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="message" class="form-label">Nachricht</label>
+              <textarea
+                id="message"
+                name="message"
+                class="form-input form-textarea"
+                rows="5"
+                placeholder="Erzählen Sie uns von Ihrem Projekt…"
+                required
+                aria-required="true"
+              ></textarea>
+            </div>
+
+            <!-- Status region (screen reader) -->
+            <div
+              id="form-status"
+              class="form-status"
+              role="status"
+              aria-live="polite"
+              aria-atomic="true"
+            ></div>
+
+            <button type="submit" class="btn btn--accent form-submit" aria-describedby="form-status">
+              Nachricht senden
+            </button>
+
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container footer__inner">
+
+      <!-- Logo + tagline -->
+      <div class="footer__brand">
+        <a href="#" class="footer__logo" aria-label="Void Studio — zur Startseite">
+          <svg width="100" height="20" viewBox="0 0 120 24" fill="none" aria-hidden="true" focusable="false">
+            <text x="0" y="22" font-family="'Bebas Neue', sans-serif" font-size="24" fill="currentColor" letter-spacing="0.05em">VOID STUDIO</text>
+          </svg>
+        </a>
+        <p class="footer__tagline">Design That Disappears Into Work</p>
+      </div>
+
+      <!-- Nav -->
+      <nav class="footer__nav" aria-label="Footer navigation">
+        <ul role="list" class="footer__nav-list">
+          <li><a href="#work"     class="footer__nav-link">Work</a></li>
+          <li><a href="#services" class="footer__nav-link">Services</a></li>
+          <li><a href="#about"    class="footer__nav-link">About</a></li>
+          <li><a href="#contact"  class="footer__nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Legal -->
+      <div class="footer__legal">
+        <p>&copy; 2024 Void Studio. All rights reserved.</p>
+        <p>Berlin, Germany</p>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- SVG filter for liquid glass button -->
+  <svg class="svg-filters" aria-hidden="true" focusable="false">
+    <defs>
+      <filter id="container-glass" x="0%" y="0%" width="100%" height="100%" color-interpolation-filters="sRGB">
+        <feTurbulence type="fractalNoise" baseFrequency="0.05 0.05" numOctaves="1" seed="1" result="turbulence"/>
+        <feGaussianBlur in="turbulence" stdDeviation="2" result="blurredNoise"/>
+        <feDisplacementMap in="SourceGraphic" in2="blurredNoise" scale="70" xChannelSelector="R" yChannelSelector="B" result="displaced"/>
+        <feGaussianBlur in="displaced" stdDeviation="4" result="finalBlur"/>
+        <feComposite in="finalBlur" in2="finalBlur" operator="over"/>
+      </filter>
+    </defs>
+  </svg>
+
+  <!-- Three.js (for WebGL hero shader) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="scripts/main.js"></script>
+</body>
+</html>
